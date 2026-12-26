@@ -6,8 +6,8 @@
 
 到 [Releases](https://github.com/sunyirui1997/tom-material/releases/latest) 下载最新版：
 
-- 安卓：`汤姆猫素材灌装-安卓1.1.apk`
-- 苹果：`汤姆猫素材灌装-苹果1.1.ipa`（未签名，需自签安装）
+- 安卓：`TomMaterial-Android-1.1.apk`
+- 苹果：`TomMaterial-iOS-1.1.ipa`（未签名，需自签安装）
 
 ## 功能（1.1）
 
